@@ -23,6 +23,6 @@ Each case inside `cases/` simulates a realistic LLM code-generation evaluation t
 
 Zero external dependencies are required—both test suites run using native language tooling:
 
-### JavaScript / Node.js Cases (Node.js 18+)
+### JavaScript / Node.js Cases (v18 or higher and Go v1.21 or higher.)
 ```bash
 node --test
